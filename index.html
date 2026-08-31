@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sable &amp; Ash - Evening Brasserie</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-inner">
+        <ul class="nav-links left">
+          <li><a href="#top">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#visit">Visit</a></li>
+        </ul>
+        <a href="#top" class="wordmark">Sable &amp; Ash</a>
+        <a
+          href="https://instagram.com/"
+          class="nav-follow"
+          target="_blank"
+          rel="noopener"
+          ><i class="fa-brands fa-instagram"></i> @sableandash</a
+        >
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+          aria-controls="mobilePanel"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <div class="mobile-panel" id="mobilePanel">
+        <a href="#top">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#visit">Visit</a>
+      </div>
+    </header>
+
+    <section class="hero" id="top">
+      <div class="hero-bg">
+        <img
+          src="https://commons.wikimedia.org/wiki/Special:FilePath/Candle%20light%20dinner%20(306970309).jpg"
+          alt="Candlelit table set with a plated evening dish at Sable &amp; Ash"
+        />
+      </div>
+      <div class="hero-content">
+        <h1 class="hero-display">Sable &amp; Ash</h1>
+        <p class="hero-sub">
+          Small plates, low light, and a spot in Jhamsikhel. We built the menu
+          around the amaro cart and whatever's good this week.
+        </p>
+        <div class="hero-actions">
+          <a href="#visit" class="btn-filled">Reserve a table</a>
+          <a href="#menu" class="ghost-link"
+            >View menu <i class="fa-solid fa-arrow-right"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="menu">
+      <div class="wrap">
+        <div class="section-heading">
+          <h2>Menu</h2>
+          <p>
+            A short seasonal list built around what's good this week. Plates are
+            sized for the table, not the person.
+          </p>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-title">Starters</h3>
+          <div class="food-grid">
+            <div class="food-card">
+              <figure>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Burrata.jpg"
+                  alt="Charred fig and burrata plate"
+                />
+              </figure>
+              <div class="food-card-body">
+                <h4>
+                  Charred fig &amp; burrata <span class="price">Rs 650</span>
+                </h4>
+                <p class="desc">
+                  Torn burrata, blistered figs, hazelnut, aged balsamic, grilled
+                  sourdough.
+                </p>
+                <a href="#visit" class="ghost-link"
+                  >Reserve to try <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="food-card">
+              <figure>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Beetroot,%20spinach,%20rocket,%20goat%20cheese%20and%20pumpkin%20seeds%20salad.jpg"
+                  alt="Roasted beet salad with goat cheese"
+                />
+              </figure>
+              <div class="food-card-body">
+                <h4>
+                  Roasted beet &amp; goat cheese
+                  <span class="price">Rs 550</span>
+                </h4>
+                <p class="desc">
+                  Red and golden beets, whipped goat cheese, pumpkin seed,
+                  sherry vinaigrette.
+                </p>
+                <a href="#visit" class="ghost-link"
+                  >Reserve to try <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-title">Mains</h3>
+          <div class="food-grid">
+            <div class="food-card">
+              <figure>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Duck%20confit.jpg"
+                  alt="Duck confit with root vegetables"
+                />
+              </figure>
+              <div class="food-card-body">
+                <h4>Duck confit <span class="price">Rs 1,450</span></h4>
+                <p class="desc">
+                  Six-hour confit leg, roasted parsnip, cherry gastrique,
+                  crackling skin.
+                </p>
+                <a href="#visit" class="ghost-link"
+                  >Reserve to try <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="food-card">
+              <figure>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Steak%20frites.jpg"
+                  alt="Steak frites on a dark plate"
+                />
+              </figure>
+              <div class="food-card-body">
+                <h4>Steak &amp; frites <span class="price">Rs 1,650</span></h4>
+                <p class="desc">
+                  Hanger steak, café de Paris butter, thin-cut frites,
+                  watercress.
+                </p>
+                <a href="#visit" class="ghost-link"
+                  >Reserve to try <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="food-card">
+              <figure>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Plated%20grilled%20fish.jpg"
+                  alt="Roasted branzino with citrus"
+                />
+              </figure>
+              <div class="food-card-body">
+                <h4>Roasted branzino <span class="price">Rs 1,550</span></h4>
+                <p class="desc">
+                  Whole fish, blood orange, fennel, chili oil, olive crumb.
+                </p>
+                <a href="#visit" class="ghost-link"
+                  >Reserve to try <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-category">
+          <h3 class="category-title">Dessert &amp; Amaro</h3>
+          <div class="food-grid">
+            <div class="food-card">
+              <figure>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Lemon%20tart%20(cropped).jpg"
+                  alt="Lemon tart with torched meringue"
+                />
+              </figure>
+              <div class="food-card-body">
+                <h4>Lemon tart <span class="price">Rs 450</span></h4>
+                <p class="desc">
+                  Amaro-soaked shortbread, torched meringue, candied peel.
+                </p>
+                <a href="#visit" class="ghost-link"
+                  >Reserve to try <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+
+            <div class="food-card">
+              <figure>
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20glass%20of%20red%20wine.jpg"
+                  alt="Wine glass on a candlelit table"
+                />
+              </figure>
+              <div class="food-card-body">
+                <h4>Amaro flight <span class="price">Rs 950</span></h4>
+                <p class="desc">
+                  Three pours from the cart, chosen nightly, poured tableside.
+                </p>
+                <a href="#visit" class="ghost-link"
+                  >Reserve to try <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="featured">
+          <div class="featured-text">
+            <h2>Twelve tables, one kitchen</h2>
+            <p>
+              Sable &amp; Ash opened in 2019 in a converted textile shop in
+              Jhamsikhel. There's no host stand and no printed wine list.
+              Instead you'll find a chalkboard, a cart of bitters, and a kitchen
+              that changes course by course depending on what came in that
+              morning.
+            </p>
+            <a href="#visit" class="btn-filled">Reserve a table</a>
+          </div>
+          <div class="featured-photo">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Interior%20of%20restaurant%203-0.jpg"
+              alt="Interior of Sable &amp; Ash dining room at candlelight"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section dark" id="visit">
+      <div class="wrap">
+        <div class="visit-layout">
+          <div class="visit-text">
+            <h2>Come in from the cold</h2>
+            <p>
+              Twelve tables and a short list of dishes, with no rush to turn
+              them. Reservations open two weeks out, though the bar seats are
+              always first-come.
+            </p>
+            <dl class="visit-details">
+              <div class="visit-row">
+                <dt>Hours</dt>
+                <dd>Tue – Sat, 5:30 – 11pm<br />Closed Sun &amp; Mon</dd>
+              </div>
+              <div class="visit-row">
+                <dt>Address</dt>
+                <dd>Jhamsikhel Marg<br />Lalitpur 44700, Kathmandu Valley</dd>
+              </div>
+              <div class="visit-row">
+                <dt>Phone</dt>
+                <dd>+977 980-1234567</dd>
+              </div>
+            </dl>
+            <a href="tel:+9779801234567" class="btn-filled">Call to reserve</a>
+          </div>
+          <div class="visit-photo">
+            <img
+              src="https://commons.wikimedia.org/wiki/Special:FilePath/Bottle%20and%20glass%20of%20red%20wine.jpg"
+              alt="A glass and bottle of red wine on a dark table at Sable &amp; Ash"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer role="contentinfo">
+      <div class="wrap">
+        <div class="footer-top">
+          <a href="#top" class="wordmark">Sable &amp; Ash</a>
+          <nav class="footer-nav">
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#visit">Visit</a>
+          </nav>
+          <div class="social-icons">
+            <a href="#" aria-label="Instagram"
+              ><i class="fa-brands fa-instagram"></i
+            ></a>
+            <a href="#" aria-label="Facebook"
+              ><i class="fa-brands fa-facebook"></i
+            ></a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Sable &amp; Ash</span>
+          <span>Kathmandu, Nepal</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+      <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
